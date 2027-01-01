@@ -31,10 +31,10 @@ Hybrid Graph-RAG and vector-based movie recommendation engine built with **Node.
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | **[cinepulse-movie-rag](https://github.com/VaibhavDubey95u/cinepulse-movie-rag)** | Hybrid Graph-RAG & vector movie recommendation engine with SSE streaming and PDF ingestion | Node.js, Neo4j, Pinecone |
-| **[ChatWithAIPro](https://github.com/VaibhavDubey95u/ChatWithAIPro)** | AI chat web application written in TypeScript | TypeScript |
-| **[Qwen3-14B-AWQ-ChatApplication](https://github.com/VaibhavDubey95u/Qwen3-14B-AWQ-ChatApplication)** | Chat application built around the quantized Qwen3-14B-AWQ model | JavaScript, LLM |
 | **[AiResumeBuilder](https://github.com/VaibhavDubey95u/AiResumeBuilder)** | AI-powered web app for building resumes | JavaScript |
 | **[ExhibitPro](https://github.com/VaibhavDubey95u/ExhibitPro)** | Web application for managing exhibitions | JavaScript |
+| **[ChatWithAIPro](https://github.com/VaibhavDubey95u/ChatWithAIPro)** | AI chat web application written in TypeScript | TypeScript |
+| **[Qwen3-14B-AWQ-ChatApplication](https://github.com/VaibhavDubey95u/Qwen3-14B-AWQ-ChatApplication)** | Chat application built around the quantized Qwen3-14B-AWQ model | JavaScript, LLM |
 
 ---
 
@@ -84,3 +84,13 @@ Hybrid Graph-RAG and vector-based movie recommendation engine built with **Node.
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge" alt="VS Code" />
 </p>
+
+---
+
+<p align="center">
+  Open to interesting engineering collaborations and technical discussions.<br />
+  <a href="https://www.linkedin.com/in/vaibhav-dubey-704025314">LinkedIn</a> ·
+  <a href="mailto:dubeyvaibhav686@gmail.com">Email</a> ·
+  <a href="https://github.com/VaibhavDubey95u">GitHub</a>
+</p>
+  
