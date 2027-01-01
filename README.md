@@ -41,9 +41,9 @@ Hybrid Graph-RAG and vector-based movie recommendation engine built with **Node.
 | **[multi-agent-web-ide](https://github.com/VaibhavDubey95u/multi-agent-web-ide)** | Autonomous multi-agent software engineering platform with human-in-the-loop workflows, live previews, and ZIP export | LangGraph, Node.js, React |
 | **[cinepulse-movie-rag](https://github.com/VaibhavDubey95u/cinepulse-movie-rag)** | Hybrid Graph-RAG & vector movie recommendation engine with SSE streaming and PDF ingestion | Node.js, Neo4j, Pinecone |
 | **[AiResumeBuilder](https://github.com/VaibhavDubey95u/AiResumeBuilder)** | AI-powered web app for building resumes | JavaScript |
+| **[CodePL](https://github.com/VaibhavDubey95u/CodePL)** | Full-stack coding practice platform with an integrated code editor, submission tracking, AI doubt-solving chat, video editorials, and an admin panel | MongoDB, Express, React, Node.js |
 | **[ExhibitPro](https://github.com/VaibhavDubey95u/ExhibitPro)** | Web application for managing exhibitions | JavaScript |
 | **[ChatWithAIPro](https://github.com/VaibhavDubey95u/ChatWithAIPro)** | AI chat web application written in TypeScript | TypeScript |
-| **[Qwen3-14B-AWQ-ChatApplication](https://github.com/VaibhavDubey95u/Qwen3-14B-AWQ-ChatApplication)** | Chat application built around the quantized Qwen3-14B-AWQ model | JavaScript, LLM |
 
 ---
 
