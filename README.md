@@ -18,6 +18,14 @@ Developer based in **Surat, India**, building web applications, backend APIs, an
 
 ### Featured Project
 
+**[multi-agent-web-ide](https://github.com/VaibhavDubey95u/multi-agent-web-ide)**
+
+Autonomous multi-agent software engineering platform built with **LangGraph, Node.js, React, and WebSockets**, featuring human-in-the-loop workflows, real-time pipeline visualization, sandboxed live previews, and ZIP export.
+
+[View Repository →](https://github.com/VaibhavDubey95u/multi-agent-web-ide)
+
+<br />
+
 **[cinepulse-movie-rag](https://github.com/VaibhavDubey95u/cinepulse-movie-rag)**
 
 Hybrid Graph-RAG and vector-based movie recommendation engine built with **Node.js, Neo4j, and Pinecone**, supporting **SSE streaming** and a **resumable PDF ingestion studio**.
@@ -30,6 +38,7 @@ Hybrid Graph-RAG and vector-based movie recommendation engine built with **Node.
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| **[multi-agent-web-ide](https://github.com/VaibhavDubey95u/multi-agent-web-ide)** | Autonomous multi-agent software engineering platform with human-in-the-loop workflows, live previews, and ZIP export | LangGraph, Node.js, React |
 | **[cinepulse-movie-rag](https://github.com/VaibhavDubey95u/cinepulse-movie-rag)** | Hybrid Graph-RAG & vector movie recommendation engine with SSE streaming and PDF ingestion | Node.js, Neo4j, Pinecone |
 | **[AiResumeBuilder](https://github.com/VaibhavDubey95u/AiResumeBuilder)** | AI-powered web app for building resumes | JavaScript |
 | **[ExhibitPro](https://github.com/VaibhavDubey95u/ExhibitPro)** | Web application for managing exhibitions | JavaScript |
